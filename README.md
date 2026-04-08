@@ -1,4 +1,9 @@
-# Zorvyan Dashboard
+# 📊 Zorvyan Finance Dashboard
+
+![React](https://img.shields.io/badge/React-18.0-blue?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-4.0-purple?style=for-the-badge&logo=vite)
+![Zustand](https://img.shields.io/badge/Zustand-State_Management-yellow?style=for-the-badge)
 
 A clean, interactive React finance dashboard for internal financial management. Built with React 18, TypeScript, and modern dev tools.
 
